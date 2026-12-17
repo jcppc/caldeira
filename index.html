@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8fc">
+  <meta name="description" content="Teaching, research and contact information for João Caldeira.">
+  <title>João Caldeira — Teaching &amp; Research</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172033;
+      --muted: #647087;
+      --blue: #2457f5;
+      --line: #e4e9f2;
+      --paper: #fff;
+      --wash: #f5f7fb;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 28px;
+      background: radial-gradient(ellipse at 82% 8%, #e8eeff 0, transparent 34%), var(--wash);
+      color: var(--ink);
+      font: 15px/1.5 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: inherit; }
+    .page { width: min(1200px, 100%); }
+    .topline { display: flex; justify-content: space-between; align-items: center; margin: 0 2px 16px; color: var(--muted); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
+    .topline strong { color: var(--blue); font-weight: 750; }
+    .language { display: flex; gap: 3px; padding: 3px; border: 1px solid var(--line); border-radius: 99px; background: white; letter-spacing: 0; }
+    .language button { border: 0; border-radius: 99px; padding: 5px 9px; background: transparent; color: var(--muted); font: inherit; font-size: 10px; font-weight: 700; cursor: pointer; }
+    .language button[aria-pressed="true"] { background: var(--blue); color: white; }
+    .card { overflow: hidden; display: grid; grid-template-columns: minmax(0, 1fr) 280px; min-height: 700px; background: var(--paper); border: 1px solid #e8ecf3; border-radius: 24px; box-shadow: 0 24px 70px #24304a12; }
+    main { padding: clamp(32px, 5vw, 64px); }
+    .eyebrow { margin: 0 0 10px; color: var(--blue); font-size: 12px; font-weight: 750; letter-spacing: .15em; text-transform: uppercase; }
+    h1 { margin: 0; font-size: clamp(42px, 6vw, 68px); line-height: 1.02; letter-spacing: -.055em; }
+    .intro { max-width: 530px; margin: 18px 0 34px; color: var(--muted); font-size: 16px; }
+    .section-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+    h2 { margin: 0; font-size: 14px; letter-spacing: .02em; }
+    .year { color: var(--muted); font-size: 12px; font-weight: 650; }
+    .course { display: flex; justify-content: space-between; align-items: center; gap: 18px; padding: 17px 18px; border: 1px solid var(--line); border-radius: 14px; text-decoration: none; transition: border-color .18s, transform .18s, box-shadow .18s; }
+    .course:hover, .course:focus-visible { transform: translateY(-2px); border-color: #9eb4ff; box-shadow: 0 8px 24px #2457f511; outline: none; }
+    .course-title { display: block; font-size: 16px; font-weight: 730; }
+    .course-sub { display: block; margin-top: 3px; color: var(--muted); font-size: 12px; }
+    .arrow { display: grid; width: 34px; height: 34px; flex: 0 0 34px; place-items: center; border-radius: 50%; background: #edf1ff; color: var(--blue); font-size: 18px; }
+    .research { display: flex; align-items: center; gap: 14px; margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--line); text-decoration: none; }
+    .research-icon { display: grid; width: 42px; height: 42px; place-items: center; border-radius: 12px; background: #eef4ff; color: var(--blue); font-size: 18px; }
+    .research strong, .research small { display: block; }
+    .research small { margin-top: 2px; color: var(--muted); font-size: 12px; }
+    .research .arrow { margin-left: auto; width: 30px; height: 30px; flex-basis: 30px; background: transparent; }
+    aside { position: relative; display: flex; flex-direction: column; justify-content: flex-end; min-height: 700px; padding: 26px; background: #111a2b; color: white; }
+    aside::before { position: absolute; inset: 0; background: linear-gradient(180deg, #111a2b05 15%, #111a2be8 100%); content: ""; }
+    .portrait { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; object-position: center center; }
+    .profile { position: relative; z-index: 1; }
+    .profile-label { margin: 0 0 14px; color: #b7c5e1; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+    .contact { padding-top: 15px; border-top: 1px solid #ffffff40; }
+    .contact strong { display: block; margin-bottom: 3px; font-size: 13px; }
+    .contact-links { display: grid; gap: 5px; }
+    .contact a { width: fit-content; max-width: 100%; color: #d3d9e7; font-size: 11px; overflow-wrap: anywhere; text-decoration-color: #ffffff70; text-underline-offset: 3px; }
+    .contact .placeholder { color: #aab5c9; font-size: 11px; }
+    footer { display: flex; justify-content: space-between; gap: 14px; margin: 14px 3px 0; color: #7d8798; font-size: 11px; }
+    @media (max-width: 760px) {
+      body { display: block; padding: 18px 14px; }
+      .topline { margin-bottom: 12px; }
+      .card { grid-template-columns: 1fr; }
+      main { padding: 34px 25px; }
+      aside { min-height: 360px; }
+      footer { flex-wrap: wrap; }
+    }
+    @media (max-width: 380px) { .topline span:last-child { display: none; } }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="topline"><strong data-en="Academic profile" data-pt="Perfil académico">Academic profile</strong><span data-en="Teaching · Research · Academia" data-pt="Ensino · Investigação · Academia">Teaching · Research · Academia</span><div class="language" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="pt" aria-pressed="false">PT</button></div></div>
+    <div class="card">
+      <main>
+        <p class="eyebrow" data-en="Professor · Lusófona" data-pt="Professor · Lusófona">Professor · Lusófona</p>
+        <h1>João<br>Caldeira<span style="color:var(--blue)">.</span></h1>
+        <p class="intro" data-en="Teaching and research in information science technologies, data, and the ideas that connect them." data-pt="Ensino e investigação nas áreas da ciência e tecnologias da informação, dos dados e das ideias que as ligam.">Teaching and research in information science technologies, data, and the ideas that connect them.</p>
+
+        <section aria-labelledby="classes-title">
+          <div class="section-head">
+            <h2 id="classes-title" data-en="Teaching" data-pt="Ensino">Teaching</h2>
+            <span class="year" data-en="Academic year 2026/27" data-pt="Ano letivo 2026/27">Academic year 2026/27</span>
+          </div>
+          <a class="course" href="classes/bases-de-dados/">
+            <span><span class="course-title">Bases de Dados</span><span class="course-sub" data-en="Course materials and resources" data-pt="Materiais e recursos da unidade curricular">Course materials and resources</span></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </section>
+
+        <a class="research" href="research/">
+          <span class="research-icon" aria-hidden="true">⌁</span>
+          <span><strong data-en="Research activities" data-pt="Atividades de investigação">Research activities</strong><small data-en="Projects, publications and current work" data-pt="Projetos, publicações e trabalho em curso">Projects, publications and current work</small></span>
+          <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+      </main>
+      <aside aria-label="Profile and contact">
+        <img class="portrait" src="jc.png" alt="João Caldeira">
+        <div class="profile">
+          <div class="contact"><strong data-en="Contact" data-pt="Contacto">Contact</strong><div class="contact-links">
+            <a href="mailto:joao.caldeira@ulusofona.pt">joao.caldeira@ulusofona.pt</a>
+            <a href="https://github.com/jcppc" target="_blank" rel="noopener noreferrer">GitHub · jcppc ↗</a>
+            <a href="https://www.linkedin.com/in/joao-carlos-caldeira/" target="_blank" rel="noopener noreferrer">LinkedIn · João Caldeira ↗</a>
+            <span class="placeholder" data-en="TikTok · account to be added" data-pt="TikTok · conta a adicionar">TikTok · account to be added</span>
+            <span class="placeholder" data-en="YouTube · account to be added" data-pt="YouTube · conta a adicionar">YouTube · account to be added</span>
+          </div></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+  <script>
+    const languageButtons = document.querySelectorAll('[data-lang]');
+    function setLanguage(language) {
+      document.documentElement.lang = language;
+      document.querySelectorAll('[data-en][data-pt]').forEach((element) => {
+        element.textContent = element.dataset[language];
+      });
+      languageButtons.forEach((button) => {
+        button.setAttribute('aria-pressed', String(button.dataset.lang === language));
+      });
+      document.title = language === 'pt' ? 'João Caldeira — Ensino e Investigação' : 'João Caldeira — Teaching & Research';
+      try { localStorage.setItem('jc-language', language); } catch {}
+    }
+    languageButtons.forEach((button) => button.addEventListener('click', () => setLanguage(button.dataset.lang)));
+    let savedLanguage = 'en';
+    try { savedLanguage = localStorage.getItem('jc-language') || 'en'; } catch {}
+    setLanguage(savedLanguage);
+  </script>
+</body>
+</html>

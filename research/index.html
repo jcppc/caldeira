@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research — João Caldeira</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 32px 20px; background: #f5f7fb; color: #172033; font: 16px/1.6 system-ui, sans-serif; }
+    main { max-width: 720px; margin: 8vh auto; padding: 44px; background: white; border: 1px solid #e4e9f2; border-radius: 20px; box-shadow: 0 20px 60px #24304a10; }
+    a { color: #2457f5; text-decoration: none; }
+    .language { display: flex; justify-content: flex-end; gap: 4px; }
+    .language button { border: 1px solid #e4e9f2; border-radius: 99px; padding: 6px 11px; background: white; color: #647087; font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
+    .language button[aria-pressed="true"] { background: #2457f5; color: white; border-color: #2457f5; }
+    h1 { margin: 22px 0 8px; font-size: clamp(32px, 7vw, 50px); line-height: 1.1; letter-spacing: -.04em; }
+    p { color: #647087; }
+    .tag { color: #2457f5; font-size: 12px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+    .note { margin-top: 30px; padding: 16px; border-radius: 12px; background: #f5f7fb; }
+    @media (max-width: 500px) { main { padding: 28px 22px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="language" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="pt" aria-pressed="false">PT</button></div>
+    <a href="../">← João Caldeira</a>
+    <p class="tag" data-en="Research" data-pt="Investigação">Research</p>
+    <h1 data-en="Research activities" data-pt="Atividades de investigação">Research activities</h1>
+    <p data-en="Information about projects, publications and current research will be added here." data-pt="A informação sobre projetos, publicações e investigação em curso será adicionada aqui.">Information about projects, publications and current research will be added here.</p>
+    <div class="note" data-en="This page is ready for research activities and related links." data-pt="Esta página está preparada para atividades de investigação e ligações relacionadas.">This page is ready for research activities and related links.</div>
+  </main>
+  <script>
+    const buttons = document.querySelectorAll('[data-lang]');
+    function setLanguage(language) {
+      document.documentElement.lang = language;
+      document.querySelectorAll('[data-en][data-pt]').forEach((el) => { el.textContent = el.dataset[language]; });
+      buttons.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.lang === language)));
+      try { localStorage.setItem('jc-language', language); } catch {}
+    }
+    buttons.forEach((button) => button.addEventListener('click', () => setLanguage(button.dataset.lang)));
+    let language = 'en';
+    try { language = localStorage.getItem('jc-language') || 'en'; } catch {}
+    setLanguage(language);
+  </script>
+</body>
+</html>
