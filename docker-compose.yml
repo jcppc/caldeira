@@ -1,6 +1,7 @@
 services:
   website:
+    container_name: caldeira-web
     build: .
     ports:
-      - "${WEB_PORT:-8080}:80"
+      - "${WEB_PORT:-8980}:80"
     restart: unless-stopped
