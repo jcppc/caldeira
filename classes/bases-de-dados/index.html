@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bases de Dados — João Caldeira</title>
+  <title>Databases — João Caldeira</title>
   <style>
     * { box-sizing: border-box; }
     body { margin: 0; padding: 32px 20px; background: #f5f7fb; color: #172033; font: 16px/1.6 system-ui, sans-serif; }
@@ -24,7 +24,7 @@
     <div class="language" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="pt" aria-pressed="false">PT</button></div>
     <a href="../../">← João Caldeira</a>
     <p class="tag" data-en="Academic year 2026/27" data-pt="Ano letivo 2026/27">Academic year 2026/27</p>
-    <h1>Bases de Dados</h1>
+    <h1 data-en="Databases" data-pt="Bases de Dados">Databases</h1>
     <p data-en="Course materials and resources will be added here." data-pt="Os materiais e recursos da unidade curricular serão adicionados aqui.">Course materials and resources will be added here.</p>
     <div class="note" data-en="A dedicated space for lecture notes, assignments and other course content." data-pt="Espaço dedicado a apontamentos, trabalhos e outros conteúdos da unidade curricular.">A dedicated space for lecture notes, assignments and other course content.</div>
   </main>
@@ -34,6 +34,7 @@
       document.documentElement.lang = language;
       document.querySelectorAll('[data-en][data-pt]').forEach((el) => { el.textContent = el.dataset[language]; });
       buttons.forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.lang === language)));
+      document.title = language === 'pt' ? 'Bases de Dados — João Caldeira' : 'Databases — João Caldeira';
       try { localStorage.setItem('jc-language', language); } catch {}
     }
     buttons.forEach((button) => button.addEventListener('click', () => setLanguage(button.dataset.lang)));
