@@ -1,0 +1,208 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "IT Infrastructure and Networks Administration",
+    "section": "",
+    "text": "Prefácio\nEste documento é um guia prático, fruto da compilação de uma longa lista de exercícios com feramentas de gestão e administração de infraestrutura e redes IT ministradas nas aulas da mesma unidade curricular na Universidade Lusófona. Cobre aspectos sobre a instalação de ambientes de Virtualização, Containers e Cloud. Agrega desde exercícios introdutórios até tarefas mais complexas e demoradas, incluindo criação de containers, configuração de rede, firewalls, CI/CD e muito mais. É voltado principalmente para alunos que estão a começar a aprender a gerir infraestruturas IT, porém também pode ser utilizado por indivíduos com níveis mais elevados de experiência. Cada exercício terá a solução correspondente e eventualmente algumas alternativas para realizar a mesma tarefa.\nAlguns exercícios podem começar por listar os objetivos de aprendizagem e os materiais de leitura necessários, com referências adicionais, caso se justifique. A inclusão de notas ajuda a apresentar os métodos e dar alguns exemplos, mas são menos detalhadas do que os materiais de leitura. Algumas notas são mensagens importantes para concluir as tarefas corretamente.\nEspera-se que o público alvo seja não iniciante em linguagens de programação e que tenha algum conhecimento em algoritmos e experiência em codificação genérica.",
+    "crumbs": [
+      "Prefácio"
+    ]
+  },
+  {
+    "objectID": "index.html#autor",
+    "href": "index.html#autor",
+    "title": "IT Infrastructure and Networks Administration",
+    "section": "Autor",
+    "text": "Autor\nJoão Caldeira. Professor Auxiliar na Universidade Lusófona e Investigador Associado na COPELABS em Lisboa, Portugal.",
+    "crumbs": [
+      "Prefácio"
+    ]
+  },
+  {
+    "objectID": "index.html#licença",
+    "href": "index.html#licença",
+    "title": "IT Infrastructure and Networks Administration",
+    "section": "Licença",
+    "text": "Licença\nEste trabalho é licenciado sob as condições descritas em Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License",
+    "crumbs": [
+      "Prefácio"
+    ]
+  },
+  {
+    "objectID": "docker.html",
+    "href": "docker.html",
+    "title": "1  Docker",
+    "section": "",
+    "text": "1.1 Download\nO Docker pode ser instalado em formato desktop (apenas Windows ou macOS) ou em formato de linha de comando (Windows, macOS e Linux). Aceda à página do Docker e faça o download da versão correspondente ao seu sistema operativo, tal como demonstrado na Figura 1.1.",
+    "crumbs": [
+      "Tools Setup",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Docker</span>"
+    ]
+  },
+  {
+    "objectID": "docker.html#download",
+    "href": "docker.html#download",
+    "title": "1  Docker",
+    "section": "",
+    "text": "Figura 1.1: Download de Docker",
+    "crumbs": [
+      "Tools Setup",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Docker</span>"
+    ]
+  },
+  {
+    "objectID": "docker.html#instalação",
+    "href": "docker.html#instalação",
+    "title": "1  Docker",
+    "section": "1.2 Instalação",
+    "text": "1.2 Instalação\n\n1.2.1 Windows\n\n\n\n\n\n\nNotaNota\n\n\n\nInstruções válidas apenas para Windows 8 ou posterior\n\n\nObter o instalador da versão atual para Windows do Docker Desktop.\nA instalação desta versão irá disponibilizar o cliente de linha de comandos e powershell.\n\n\n\n\n\n\nNotaNota\n\n\n\nA instalação de Docker em ambiente Windows requer a activação da componente Windows System for Linux versão 2 ( WSL2).\n\n\nEm caso de falha no WSL, consultar o Troubleshooting do Windows Subsystem for Linux | Microsoft Learn\n\n\n1.2.2 macOS\n\n\n\n\n\n\nNotaNota\n\n\n\nInstruções válidas apenas para MacOs\n\n\nObter o instalador da versão atual para macOS do Docker Desktop.\nEm macOS, também se pode instalar directamente em linha de comando utilizando semelhantes procedimentos que se indicam para Linux.\nOs utilizadores de Docker em macOS devem ativar a seguinte opção nas configurações do Docker Desktop, tal como apresentado na Figura 1.2:\n\nUse Rosetta for x86/amd64 emulation on Apple Silicon\nAtivar e fazer Restart\n\n\n\n\n\n\n\nFigura 1.2: Configuração Docker Desktop em macOS\n\n\n\n\n\n1.2.3 Linux\n\n\n\n\n\n\nNotaNota\n\n\n\nAs indicações referem-se a instalação em Amazon Linux 2 (AWS)\n\n\nO processo pode variar em função da implementação Linux utilizada\n\nEx.: Ubuntu.\nActualizar pacotes, garantindo que o sistema operativo está actualizado (opcional)\n\n\nsudo yum update -y\n\n\nInstalar o Docker Engine\n\n\nsudo amazon-linux-extras install docker\n\n\nIniciar o Docker\n\n\nsudo service docker start\n\n\nVerificar o estado do serviço e versão\n\n\ndocker info",
+    "crumbs": [
+      "Tools Setup",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Docker</span>"
+    ]
+  },
+  {
+    "objectID": "docker.html#docker-hub",
+    "href": "docker.html#docker-hub",
+    "title": "1  Docker",
+    "section": "1.3 Docker Hub",
+    "text": "1.3 Docker Hub\n\n1.3.1 Registo (opcional)\nAs instalações podem ser feitas de forma anónima ou em formato autenticado, via Docker Hub.\nÉ recomendado que cada utilizador esteja registado.\n\n\n\n\n\n\nFigura 1.3: Docker Hub\n\n\n\n\n\n\n\n\n\nFigura 1.4: Registo no Docker Hub",
+    "crumbs": [
+      "Tools Setup",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Docker</span>"
+    ]
+  },
+  {
+    "objectID": "portainer.html",
+    "href": "portainer.html",
+    "title": "2  Portainer",
+    "section": "",
+    "text": "2.1 Download\nPara gestão de contentores iremos utilizar a solução Portainer, tal como identificado na Figura 2.1.",
+    "crumbs": [
+      "Tools Setup",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Portainer</span>"
+    ]
+  },
+  {
+    "objectID": "portainer.html#download",
+    "href": "portainer.html#download",
+    "title": "2  Portainer",
+    "section": "",
+    "text": "Figura 2.1: Instalação de Portainer",
+    "crumbs": [
+      "Tools Setup",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Portainer</span>"
+    ]
+  },
+  {
+    "objectID": "portainer.html#instalação",
+    "href": "portainer.html#instalação",
+    "title": "2  Portainer",
+    "section": "2.2 Instalação",
+    "text": "2.2 Instalação\nBasta instalar a versão Community e seguir os seguintes passos:\n\nCriar um volume para os dados persistentes\n\n\ndocker volume create portainer_data\n\n\nInstalar a Community Edition\n\n\ndocker run -d -p 8000:8000 -p 9443:9443 --name portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce:latest\n\n\nAceder à gestão de contentores no seguinte endereço.\n\nPortainer Dashboard.",
+    "crumbs": [
+      "Tools Setup",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Portainer</span>"
+    ]
+  },
+  {
+    "objectID": "portainer.html#configuração",
+    "href": "portainer.html#configuração",
+    "title": "2  Portainer",
+    "section": "2.3 Configuração",
+    "text": "2.3 Configuração\n\nFazer a configuração inicial do Portainer, criando um utilizador de gestão.\n\n\n\n\n\n\n\nFigura 2.2: Instalação de Portainer\n\n\n\n\nEscolher a opção Get Started\n\n\n\n\n\n\n\nFigura 2.3: Instalação de Portainer\n\n\n\n\nNo menu do lado esquerdo seleccionar a opção Containers",
+    "crumbs": [
+      "Tools Setup",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Portainer</span>"
+    ]
+  },
+  {
+    "objectID": "classes/week2.html",
+    "href": "classes/week2.html",
+    "title": "3  Week 2 (08-Oct-2026)",
+    "section": "",
+    "text": "3.1 Docker Introductory Exercises",
+    "crumbs": [
+      "Classes",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Week 2 (08-Oct-2026)</span>"
+    ]
+  },
+  {
+    "objectID": "classes/week2.html#docker-introductory-exercises",
+    "href": "classes/week2.html#docker-introductory-exercises",
+    "title": "3  Week 2 (08-Oct-2026)",
+    "section": "",
+    "text": "3.1.1 1. Install Docker\n\nExercise: Install Docker on your local machine.\nSolution: Follow the official installation instructions for your operating system:\n\nWindows & macOS: Use Docker Desktop - Docker Installation Guide\nLinux: Use apt, yum, or dnf to install Docker.\nsudo apt-get update\nsudo apt-get install docker-ce docker-ce-cli containerd.io\n\nVerification: Run the command:\n\n\n     docker --version\n\n\nExpected Output: Displays the installed Docker version.\n\n\n\n\n3.1.2 2. Run Your First Container\n\nExercise: Run a simple container using the hello-world image.\nSolution:\n\n\n     docker run hello-world\n\n\nExpected Output: A message indicating that Docker is successfully installed.\n\n\n\n\n3.1.3 3. List Docker Images\n\nExercise: List all Docker images on your system.\nSolution:\n\n\n     docker images\n\n\nExpected Output: A table listing all images, including hello-world.\n\n\n\n\n3.1.4 4. Pull a Docker Image\n\nExercise: Pull the nginx image from Docker Hub.\nSolution:\n\n\n     docker pull nginx\n\n\nExpected Output: Confirmation of the download and extraction of the nginx image.\n\n\n\n\n3.1.5 5. Run a Web Server in a Container\n\nExercise: Run the nginx container and map port 80 on the container to port 8080 on the host.\nSolution:\n\n\n     docker run -d -p 8080:80 nginx\n\n\nExpected Output: A unique container ID indicating that the container is running.\nVerification: Open http://localhost:8080 in a web browser to see the default Nginx page.\n\n\n\n\n3.1.6 6. List Running Containers\n\nExercise: List all running containers.\nSolution:\n\n\n     docker ps\n\n\nExpected Output: A table listing the running nginx container.\n\n\n\n\n3.1.7 7. Stop a Running Container\n\nExercise: Stop the running nginx container.\nSolution:\n\n\n     docker stop &lt;container_id&gt;\n\n\nNote: Replace &lt;container_id&gt; with the actual ID from the docker ps command.\nExpected Output: The container ID indicating it was stopped successfully.\n\n\n\n\n3.1.8 8. Remove a Container\n\nExercise: Remove the stopped nginx container.\nSolution:\n\n\n     docker rm &lt;container_id&gt;\n\n\nNote: Replace &lt;container_id&gt; with the actual ID of the container.\nExpected Output: The container ID indicating it was removed.\n\n\nThese exercises introduce basic Docker concepts, from running containers to creating images and using volumes. Completing them will give you a solid foundation in Docker usage.",
+    "crumbs": [
+      "Classes",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Week 2 (08-Oct-2026)</span>"
+    ]
+  },
+  {
+    "objectID": "classes/week3.html",
+    "href": "classes/week3.html",
+    "title": "4  Week 3 (15-Oct-2026)",
+    "section": "",
+    "text": "4.1 Docker Introductory Exercises",
+    "crumbs": [
+      "Classes",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Week 3 (15-Oct-2026)</span>"
+    ]
+  },
+  {
+    "objectID": "classes/week3.html#docker-introductory-exercises",
+    "href": "classes/week3.html#docker-introductory-exercises",
+    "title": "4  Week 3 (15-Oct-2026)",
+    "section": "",
+    "text": "4.1.1 9. Build a Docker Image from a Dockerfile\n\nExercise: Create a simple Dockerfile that uses the nginx base image and copies an index.html file into the container.\nSolution:\nCreate a directory for your project:\n\n   mkdir my-nginx\n   cd my-nginx\n\n\nCreate a file named Dockerfile:\n\n\n        FROM nginx\n        COPY index.html /usr/share/nginx/html/index.html\n        # Expose the port\n        EXPOSE 80\n\n\nCreate a simple index.html with some content in the same directory.\nBuild the Docker image:\n\n\n\n        docker build -t my-nginx .\n\n\nExpected Output: Successful build message with a new image tagged as my-nginx.\n\n\n\n\n4.1.2 10. Run a Container with a Volume\n\nExercise: Run the nginx container and mount a host directory to the container.\nSolution:\n\n\n     docker run -d -p 8080:80 -v /path/to/local/directory:/usr/share/nginx/html nginx\n\n\nConfirmation: Now put some files in directory /path/to/local/directory and check that they appear in the container in folder /usr/share/nginx/html .\nNote: Replace /path/to/local/directory with the path to your directory containing HTML files.\nExpected Output: A unique container ID indicating that the container is running.\nVerification: Open http://localhost:8080 in a web browser to see the content of the mounted directory.\n\n\n\n\n4.1.3 11. Connect to a running Container\nTo connect to a running container called nginx, you can use the docker exec command. This allows you to run commands inside the container and access its shell. Here’s how you can do it:\n\n  docker exec -it nginx /bin/bash\n\n\n\n4.1.4 Explanation:\n\ndocker exec: This command runs a command in a running container.\n-it: This flag allows you to interact with the container (interactive mode and pseudo-TTY).\nnginx: The name or ID of the running container you want to connect to.\n/bin/bash: The shell you want to use. If your container doesn’t have bash, you can try /bin/sh instead.\n\nAfter running this command, you will be inside the nginx container’s shell, where you can navigate and execute commands as needed.\n\nPushing an image to Docker Hub involves a few straightforward steps. Here’s a complete example of how to do it:\n\n\n4.1.5 12. Log In to Docker Hub\n\nRegistration: Open Docker Hub Registration (https://hub.docker.com) in a web browser to register in Docker Hub.\n\nBefore you can push an image to Docker Hub, you need to log in:\n\ndocker login\n\nYou will be prompted to enter your Docker Hub username and password.\n\n\nAccording with the username you created on Docker Hub, build your image with that username. (for example: if your username is jcppc).\nBuild the Docker image: docker build -t jcppc/my-nginx .\n\n\n        docker build -t yourusername/my-nginx .\n\n\n\n4.1.6 13. Push the Image to Docker Hub\nNow you can push your image to Docker Hub:\n\ndocker push yourusername/my-nginx:latest\n\n\n\n\n4.1.7 14. Verify the Image on Docker Hub\nAfter a successful push, you can verify that your image has been uploaded by visiting your Docker Hub profile here and looking for yourusername/my-nginx in your repositories.\n\n\n\n4.1.8 Conclusion\nYou have successfully created a Docker image for a simple Website application, built it, and pushed it to Docker Hub. You can now share this image with others or deploy it on various platforms that support Docker.\nThese exercises introduce basic Docker concepts, from running containers to creating images and using volumes. Completing them will give you a solid foundation in Docker usage.",
+    "crumbs": [
+      "Classes",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Week 3 (15-Oct-2026)</span>"
+    ]
+  },
+  {
+    "objectID": "classes/week4.html",
+    "href": "classes/week4.html",
+    "title": "5  Week 4/5 (22/29-Out-2026)",
+    "section": "",
+    "text": "5.1 Portainer Introductory Exercises",
+    "crumbs": [
+      "Classes",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Week 4/5 (22/29-Out-2026)</span>"
+    ]
+  },
+  {
+    "objectID": "classes/week4.html#portainer-introductory-exercises",
+    "href": "classes/week4.html#portainer-introductory-exercises",
+    "title": "5  Week 4/5 (22/29-Out-2026)",
+    "section": "",
+    "text": "5.1.1 Getting Started with Portainer\n\nQuestion: What is Portainer, and why would you use it?\n\nSolution: Portainer is a management tool that simplifies the use of Docker containers. It provides a graphical interface to manage Docker environments, making it easier to deploy, monitor, and manage containers.\n\nQuestion: How do you install Portainer on a Docker-enabled system?\n\nSolution: Use the following command:\ndocker volume create portainer_data\n\ndocker run -d -p 8000:8000 -p 9443:9443 --name portainer --restart=always -v /var/run/docker.sock:/var/run/docker.sock -v portainer_data:/data portainer/portainer-ce:latest\n\nQuestion: How can you access the Portainer web interface after installation?\n\nSolution: Open a web browser and navigate to https://&lt;server-ip&gt;:9443.\n\n\n\n\n5.1.2 Basic Container Management\n\nQuestion: How do you deploy a new container using Portainer?\n\nSolution: Go to “Containers” &gt; “Add Container,” specify the container name, image, ports, and other settings, then click “Deploy the container.”\n\nQuestion: How do you start, stop, and restart a container in Portainer?\n\nSolution: Click on the container name, and use the “Start,” “Stop,” or “Restart” buttons.\n\nQuestion: How can you view the logs of a container in Portainer?\n\nSolution: Select the container, then click on the “Logs” tab.\n\nQuestion: How do you execute a command inside a running container using Portainer?\n\nSolution: Go to the container and click on “Console,” then choose “bash” or “sh” and start the session.\n\nQuestion: What are the steps to remove a container in Portainer?\n\nSolution: Select the container, stop it if running, and click the “Remove” button.\n\n\n\n\n5.1.3 Image Management\n\nQuestion: How do you pull a new image from Docker Hub using Portainer?\n\nSolution: Go to “Images” &gt; “Pull Image,” enter the name of the image, and click “Pull.”\n\nQuestion: How do you see all the Docker images stored on your system in Portainer?\n\nSolution: Go to “Images” to view the list of images.\n\nQuestion: How can you remove unused images in Portainer?\n\nSolution: Select the image and click “Remove.”\n\n\n\n\n5.1.4 Network Management\n\nQuestion: How do you create a new network in Portainer?\n\nSolution: Go to “Networks” &gt; “Add Network,” specify the network details, and click “Create Network.”\n\nQuestion: How can you attach a running container to a different network in Portainer?\n\nSolution: Go to the container’s details, click on “Networks,” and add the container to a new network.\n\nQuestion: How do you view details about a specific network in Portainer?\n\nSolution: Go to “Networks” and click on the network name to view its details.\n\n\n\n\n5.1.5 Volume Management\n\nQuestion: How do you create a new volume in Portainer?\n\nSolution: Go to “Volumes” &gt; “Add Volume,” specify the volume name, and click “Create Volume.”\n\nQuestion: How can you mount a volume to a container in Portainer?\n\nSolution: While deploying or editing a container, go to the “Volumes” section and add the volume.\n\nQuestion: How do you remove a volume that is no longer in use?\n\nSolution: Go to “Volumes,” select the volume, and click “Remove.”\n\n\n\n\n5.1.6 Stack Management\n\nQuestion: What is a stack in Portainer, and how do you deploy one?\n\nSolution: A stack is a group of interrelated services defined by a Docker Compose file. Go to “Stacks” &gt; “Add Stack,” upload or paste your Compose file, and click “Deploy the stack.”\n\nQuestion: How can you view the status of a stack in Portainer?\n\nSolution: Go to “Stacks” and click on the stack name to see the details and status of each service.\n\nQuestion: How do you remove a stack in Portainer?\n\nSolution: Select the stack, and click the “Remove” button.\n\n\n\n5.1.6.1 Add a Stack (one container)\nTo add an Nginx container using Docker Compose in Portainer, you can follow these steps:\n20.1. Access Portainer: - Log into your Portainer dashboard.\n20.2. Navigate to Stacks: - Go to the menu on the left and click on Stacks. - Click on + Add Stack.\n20.3. Name the Stack: - Give your stack a name, e.g., nginx-webserver.\n20.4. Add Docker Compose Configuration: - In the Web editor section, paste the following Docker Compose YAML configuration:\n\n     services:\n       nginx:\n         image: nginx:latest\n         container_name: nginx_container\n         ports:\n           - \"80:80\"  # Exposing port 80 on the host to port 80 on the container\n         volumes:\n           - ./nginx/html:/usr/share/nginx/html  # Mounting local HTML directory to Nginx container\n         restart: always\n\n\nExplanation:\n\nimage: Defines the Nginx image that will be pulled from Docker Hub.\nports: Maps port 80 on the host to port 80 on the container, making Nginx accessible via http://your-server-ip:80.\nvolumes: Maps local directories to the Nginx container for HTML files and custom Nginx configuration.\nrestart: Ensures that the container always restarts if it stops or fails.\n\n\n20.5. Deploy the Stack: - Click on Deploy the stack. - Portainer will pull the Nginx image and start the container based on the configuration.\n20.6. Verify: - After deployment, navigate to Containers or Stacks to see your running Nginx container. - Open your browser and visit http://your-server-ip to verify that Nginx is running.\nYou can adjust the Docker Compose configuration as needed (e.g., change port mappings, add more volumes, or set environment variables).\n\n\n\n5.1.6.2 Add a Stack (one container)\nTo add a MySQL container using Docker Compose in Portainer, follow these steps:\n20.7. Access Portainer: - Log into your Portainer dashboard.\n20.8. Navigate to Stacks: - Go to the menu on the left and click on Stacks. - Click on + Add Stack.\n20.9. Name the Stack: - Give your stack a name, e.g., mysql-database.\n20.10. Add Docker Compose Configuration: - In the Web editor section, paste the following Docker Compose YAML configuration:\n\n     services:\n       mysql:\n         image: mysql:latest\n         container_name: mysql_container\n         environment:\n           - MYSQL_ROOT_PASSWORD=rootpassword  # Set the root password\n           - MYSQL_DATABASE=mydatabase         # Optional: create a database\n           - MYSQL_USER=myuser                 # Optional: create a user\n           - MYSQL_PASSWORD=mypassword         # Optional: set password for the user\n         ports:\n           - \"3306:3306\"  # Expose MySQL port 3306\n         volumes:\n           - mysql_data:/var/lib/mysql  # Persist MySQL data\n         restart: always\n\n     volumes:\n       mysql_data:\n         driver: local\n\n\nExplanation:\n\nimage: Defines the MySQL image that will be pulled from Docker Hub.\nenvironment: Set environment variables to configure MySQL (e.g., root password, database name, user, password).\nports: Maps port 3306 on the host to port 3306 on the container, making MySQL accessible.\nvolumes: Ensures data is persisted even if the container is stopped or removed.\nrestart: Automatically restarts the container if it stops or fails.\n\n\n20.11. Deploy the Stack: - Click on Deploy the stack. - Portainer will pull the MySQL image and start the container based on the configuration.\n20.12. Verify: - After deployment, navigate to Containers or Stacks to see your running MySQL container. - You can connect to the MySQL server using a MySQL client or management tool like mysql CLI, MySQL Workbench, or another application by specifying your-server-ip:3306.\nAdjust the configuration (e.g., change environment variables, port mappings, or volume settings) as needed.\n\n\n\n5.1.6.3 Add a Stack (with two containers)\nTo add both a MySQL container and an Nginx container in the same stack and network using Portainer, follow these steps:\n20.13. Access Portainer: - Log into your Portainer dashboard.\n20.14. Navigate to Stacks: - Go to the menu on the left and click on Stacks. - Click on + Add Stack.\n20.15. Name the Stack: - Give your stack a name, e.g., nginx-mysql-stack.\n20.16. Add Docker Compose Configuration: - In the Web editor section, paste the following Docker Compose YAML configuration:\n\n     services:\n       nginx:\n         image: nginx:latest\n         container_name: nginx_container\n         ports:\n           - \"80:80\"  # Expose Nginx on port 80\n         volumes:\n           - ./nginx/html:/usr/share/nginx/html  # Mount HTML files\n         networks:\n           - web_network\n         restart: always\n\n       mysql:\n         image: mysql:latest\n         container_name: mysql_container\n         environment:\n           - MYSQL_ROOT_PASSWORD=rootpassword  # Set the root password\n           - MYSQL_DATABASE=mydatabase         # Optional: create a database\n           - MYSQL_USER=myuser                 # Optional: create a user\n           - MYSQL_PASSWORD=mypassword         # Optional: set password for the user\n         ports:\n           - \"3306:3306\"  # Expose MySQL on port 3306\n         volumes:\n           - mysql_data:/var/lib/mysql  # Persist MySQL data\n         networks:\n           - web_network\n         restart: always\n\n     volumes:\n       mysql_data:\n         driver: local\n\n     networks:\n       web_network:\n         driver: bridge\n\n\nExplanation:\n\nservices: Defines both the Nginx and MySQL containers.\nnetworks: Both containers are connected to the same web_network, allowing them to communicate internally.\nvolumes: Persist data for MySQL and mount HTML/config files for Nginx.\nrestart: Ensures both containers restart automatically if they stop or fail.\n\n\n20.17. Deploy the Stack: - Click on Deploy the stack. - Portainer will pull the necessary images and start the containers based on the configuration.\n20.18. Verify: - After deployment, navigate to Containers or Stacks to see your running Nginx and MySQL containers. - Nginx will be accessible via http://your-server-ip:80, and MySQL can be accessed internally within the same network or externally via your-server-ip:3306. - You can connect to the MySQL server using a MySQL client or management tool like mysql CLI, MySQL Workbench, or another application by specifying your-server-ip:3306.\nYou can modify the configuration, such as changing environment variables, volume paths, or adding other services to the same network.\n\n\n5.1.6.4 Installing MySQL Workbench\nTo install MySQL Workbench, follow the appropriate steps for your operating system:\n\n\n\n5.1.7 1. Windows:\n20.19. Download the Installer: - Go to the MySQL Workbench download page. - Select your operating system and click on the Download button. - You may be asked to log in or sign up for an Oracle account, but you can click on No thanks, just start my download to skip this.\n20.20. Run the Installer: - Open the downloaded .msi file and run the installer. - Follow the setup wizard steps, choosing the Complete installation type to install all necessary components.\n20.21. Finish the Installation: - Once the installation is complete, click Finish. - You can now open MySQL Workbench from the Start Menu.\n\n\n5.1.8 2. macOS:\n20.22. Download the Installer: - Go to the MySQL Workbench download page. - Select macOS and download the .dmg file.\n20.23. Install the Application: - Open the downloaded .dmg file. - Drag the MySQL Workbench icon to the Applications folder.\n20.24. Open MySQL Workbench: - You can now open MySQL Workbench from the Applications folder or through Spotlight Search.\n\n\n5.1.9 3. Linux (Ubuntu/Debian):\n20.25. Open Terminal and Update Package Lists:\n\n   sudo apt update\n\n20.26. Install MySQL Workbench:\n\n   sudo apt install mysql-workbench\n\n20.27. Launch MySQL Workbench: - After installation, you can open it by searching for MySQL Workbench in your application menu or by running:\n\n     mysql-workbench\n\n\n\n5.1.10 4. Linux (CentOS/RHEL/Fedora):\n20.28. Enable the MySQL Repository (if not already installed):\n\n     sudo yum install https://dev.mysql.com/get/mysql80-community-release-el7-3.noarch.rpm\n\n20.29. Install MySQL Workbench:\n\n   sudo yum install mysql-workbench\n\n20.30. Launch MySQL Workbench: - Open MySQL Workbench from the application menu or by running:\n\n     mysql-workbench\n\nAfter installation, you can use MySQL Workbench to connect to your MySQL server and manage your databases.\n\n\n\n5.1.11 Managing Users and Teams\n\nQuestion: How do you add a new user in Portainer?\n\nSolution: Go to “Users” &gt; “Add User,” enter the username and password, and click “Create user.”\n\nQuestion: How can you create a new team in Portainer?\n\nSolution: Go to “Teams” &gt; “Add Team,” enter the team name, and assign users to the team.\n\nQuestion: How do you assign a team to a specific environment?\n\nSolution: Go to “Environments,” select the environment, and assign a team under “Access Control.”\n\n\n\n\n5.1.12 Environment Management\n\nQuestion: How do you connect Portainer to a remote Docker environment?\n\nSolution: Go to “Environments” &gt; “Add Environment,” select “Docker” and “Agent,” and provide the necessary details.\n\nQuestion: How can you configure multiple Docker environments in Portainer?\n\nSolution: Go to “Environments” and add as many environments as needed, configuring each individually.\n\nQuestion: What steps are involved in enabling TLS for a Docker environment in Portainer?\n\nSolution: While adding or editing an environment, check the “TLS” option and upload the required certificates.\n\n\n\n\n5.1.13 Resource Management\n\nQuestion: How do you limit the CPU and memory usage for a container in Portainer?\n\nSolution: While deploying or editing a container, specify the CPU and memory limits in the “Resource control” section.\n\nQuestion: How can you configure environment variables for a container?\n\nSolution: During container setup, go to the “Environment variables” section and add the key-value pairs.\n\nQuestion: How do you set up port mappings for a container in Portainer?\n\nSolution: In the “Network” section during container deployment, specify the host and container ports.\n\n\n\n\n5.1.14 Monitoring and Maintenance\n\nQuestion: How can you view the resource usage (CPU, memory, etc.) of a container in Portainer?\n\nSolution: Select the container and go to the “Stats” tab.\n\nQuestion: How do you back up Portainer data?\n\nSolution: Backup the portainer_data volume using docker run commands or manually copy the data to another location.\n\nQuestion: How can you update Portainer to a newer version?\n\nSolution: Pull the new image, stop and remove the current Portainer container, and re-deploy with the new version.\n\n\n\n\n5.1.15 Security and Access Control\n\nQuestion: How do you enable authentication in Portainer?\n\nSolution: Go to “Settings,” enable authentication, and configure users under “Users.”\n\nQuestion: How can you create and manage roles for users in Portainer?\n\nSolution: Use the “Roles” section to define specific access permissions for users.\n\nQuestion: How do you set up OAuth or LDAP authentication in Portainer?\n\nSolution: Go to “Settings” &gt; “Authentication,” and configure the external authentication provider.\n\n\n\n\n5.1.16 Advanced Topics\n\nQuestion: How do you deploy a service with replicas using Portainer?\n\nSolution: Go to “Stacks” and use a Docker Compose file to define the service with the replicas parameter.\n\nQuestion: How can you set up automatic updates for containers using Watchtower in Portainer?\n\nSolution: Deploy the Watchtower container through Portainer, specifying the --cleanup and --interval flags.\n\nQuestion: How do you deploy a custom Docker image from a private registry in Portainer?\n\nSolution: Add the registry under “Registries,” then specify the image during container deployment.\n\nQuestion: What is the process to configure Docker Swarm services in Portainer?\n\nSolution: Go to “Stacks,” and use Docker Compose files to define and deploy Swarm services.\n\nQuestion: How do you use Portainer to manage Kubernetes clusters?\n\nSolution: Connect to a Kubernetes environment in “Environments” and use the “Applications” feature to manage pods, services, and deployments.\n\n\nThese exercises cover fundamental and advanced aspects of using Portainer, helping professionals to understand both basic container management and more complex setups like multi-environment management, stacks, and security.",
+    "crumbs": [
+      "Classes",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Week 4/5 (22/29-Out-2026)</span>"
+    ]
+  },
+  {
+    "objectID": "classes/week5.html",
+    "href": "classes/week5.html",
+    "title": "6  Week 6 (05-Nov-2026)",
+    "section": "",
+    "text": "6.1 Terraform Introductory Exercises",
+    "crumbs": [
+      "Classes",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Week 6 (05-Nov-2026)</span>"
+    ]
+  },
+  {
+    "objectID": "classes/week5.html#terraform-introductory-exercises",
+    "href": "classes/week5.html#terraform-introductory-exercises",
+    "title": "6  Week 6 (05-Nov-2026)",
+    "section": "",
+    "text": "6.1.1 Terraform with Local Docker - Code Example\nTitle: Terraform for Local Docker Containers\n\nThis code uses Terraform to define and run a Docker container locally. It requires the Docker provider, pulls an image, and runs a container with specific configuration.\nCreate a directory called example1.\nCreate a file inside that directory called nginx.tf\nInclude the following contents in this file.\n\nExample Code:\n\n# Install the Docker provider (if needed)\nterraform {\n  required_providers {\n    docker = {\n      source  = \"kreuzwerker/docker\"\n      version = \"3.0.2\"\n    }\n  }\n}\n\n# Define the Docker provider\nprovider \"docker\" {\n  host = \"unix:///var/run/docker.sock\"\n  # Use this below configuration instead if Docker is running on Windows\n  # host = \"npipe:////./pipe/docker_engine\"\n}\n\n# Pull the latest Nginx image\nresource \"docker_image\" \"nginx_image\" {\n  name = \"nginx:latest\"\n}\n\n# Run a Docker container using the pulled Nginx image\nresource \"docker_container\" \"nginx_container\" {\n  image = docker_image.nginx_image.image_id\n  name  = \"nginx_server\"\n  ports {\n    internal = 80\n    external = 8080\n  }\n}\nExplanation:\n\nProvider: Connects to Docker using the local Docker socket.\nImage Resource: Downloads the Nginx Docker image.\nContainer Resource: Creates a container from the Nginx image, exposing it on port 8080 locally.\n\n\nIn the example1 directory run the follwing commands one by one and check the results.\n\nCommands to Run:\n\nterraform init: Initializes the Docker provider.\nterraform plan: To validate the configuration without really executing it.\nterraform apply: Provisions the Nginx container.\n\n\n\n6.1.2 Terraform with Local Docker using variables\n\nBased on the class slides, convert the above exercise to use a variables file and apply it to this scenario.\nThe parameter variables are the name of the container and the external port.\n\nExample Code:\nFile: main.tf\n# main.tf\n# Install the Docker provider (if needed)\nterraform {\n  required_providers {\n    docker = {\n      source  = \"kreuzwerker/docker\"\n      version = \"3.0.2\"\n    }\n  }\n}\n\n# Define the Docker provider\nprovider \"docker\" {\n  host = \"unix:///var/run/docker.sock\"\n  # Use this below configuration instead if Docker is running on Windows\n  # host = \"npipe:////./pipe/docker_engine\"\n}\n\n# Pull the latest Nginx image\nresource \"docker_image\" \"nginx_image\" {\n  name = \"nginx:latest\"\n}\n\n# Run a Docker container using the pulled Nginx image\nresource \"docker_container\" \"nginx_container\" {\n  image = docker_image.nginx_image.image_id\n  name  = var.container_name\n  ports {\n    internal = 80\n    external = var.external_port\n  }\n}\n\nCreate a file inside that directory called variables.tf\nInclude the following contents in this file.\n\nFile: variables.tf\n# variables.tf\nvariable \"container_name\" {\n  description = \"Name of the Docker container\"\n  type        = string\n}\n\nvariable \"external_port\" {\n  description = \"External port for the Docker container\"\n  type        = number\n}\n\nCreate a file inside that directory called terraform.tfvars\nInclude the following contents in this file.\n\nFile: terraform.tfvars\n# terraform.tfvars\ncontainer_name = \"my_nginx_container\"\nexternal_port  = 8080\nCommands to Run:\n\nterraform init: Initializes the Docker provider.\nterraform validate: It verifies that the configuration files (.tf and/or .tf.json) are syntactically correct.\nterraform plan: To validate the configuration without really executing it.\nterraform apply: Provisions the Nginx container.\n\n\n\n6.1.3 Deploying MySQL to Local Docker with Terraform\n\nUsing the same approach, deploy a MySQL container to docker.\nThe parameter variables are the name of the container, the external port, the database name and the root password .\nYou may search Google and/or ChatGPT to implement this exercise.\nThis code uses Terraform to define and run a MySQL Docker container locally. It requires the Docker provider, pulls an image, and runs a container with specific configuration.\nCreate a directory called example2.\nCreate a file inside that directory called main.tf\nInclude the following contents in this file.\n\nFile: main.tf\n# main.tf\n# Install the Docker provider (if needed)\nterraform {\n  required_providers {\n    docker = {\n      source  = \"kreuzwerker/docker\"\n      version = \"3.0.2\"\n    }\n  }\n}\n\n# Define the Docker provider\nprovider \"docker\" {\n  host = \"unix:///var/run/docker.sock\"\n  # Use this below configuration instead if Docker is running on Windows\n  # host = \"npipe:////./pipe/docker_engine\"\n}\n\nresource \"docker_image\" \"mysql\" {\n  name = \"mysql:latest\"\n}\n\nresource \"docker_container\" \"mysql\" {\n  image = docker_image.mysql.image_id\n  name  = var.container_name\n\n  ports {\n    internal = 3306\n    external = var.external_port\n  }\n\n  env = [\n    \"MYSQL_DATABASE=${var.database_name}\",\n    \"MYSQL_ROOT_PASSWORD=${var.root_password}\"\n  ]\n}\n\nCreate a file inside that directory called variables.tf\nInclude the following contents in this file.\n\nFile: variables.tf\nvariable \"container_name\" {\n  description = \"Name of the Docker container\"\n  type        = string\n}\n\nvariable \"external_port\" {\n  description = \"External port for the MySQL container\"\n  type        = number\n}\n\nvariable \"database_name\" {\n  description = \"Name of the MySQL database to be created\"\n  type        = string\n}\n\nvariable \"root_password\" {\n  description = \"Root password for the MySQL instance\"\n  type        = string\n  sensitive   = true\n}\n\nCreate a file inside that directory called terraform.tfvars\nInclude the following contents in this file.\n\nFile: terraform.tfvars\n# terraform.tfvars\ncontainer_name = \"mysql_container\"\nexternal_port  = 3306\ndatabase_name  = \"my_database\"\nroot_password  = \"strongpassword123\"\nCommands to Run:\n\nterraform init: Initializes the Docker provider.\nterraform validate: It verifies that the configuration files (.tf and/or .tf.json) are syntactically correct.\nterraform plan: To validate the configuration without really executing it.\nterraform apply: Provisions the Nginx container.",
+    "crumbs": [
+      "Classes",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Week 6 (05-Nov-2026)</span>"
+    ]
+  }
+]
