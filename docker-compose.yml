@@ -9,7 +9,7 @@ services:
       - .:/usr/share/nginx/html:ro
     networks:
       - caldeira-web-network
-      - caldeira-web-network
+      - gateway-network
 
 networks:
   caldeira-web-network:
