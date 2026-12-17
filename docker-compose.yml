@@ -5,3 +5,13 @@ services:
     ports:
       - "${WEB_PORT:-8980}:80"
     restart: unless-stopped
+    volumes:
+      - .:/usr/share/nginx/html:ro
+    networks:
+      - caldeira-web-network
+      - caldeira-web-network
+
+networks:
+  caldeira-web-network:
+  gateway-network:
+    external: true
