@@ -28,7 +28,7 @@
       font: 15px/1.5 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     }
     a { color: inherit; }
-    .page { width: min(1200px, 100%); }
+    .page { width: min(1360px, 100%); }
     .topline { display: flex; justify-content: space-between; align-items: center; margin: 0 2px 16px; color: var(--muted); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
     .topline strong { color: var(--blue); font-weight: 750; }
     .language { display: flex; gap: 3px; padding: 3px; border: 1px solid var(--line); border-radius: 99px; background: white; letter-spacing: 0; }
@@ -49,11 +49,14 @@
     .arrow { display: grid; width: 34px; height: 34px; flex: 0 0 34px; place-items: center; border-radius: 50%; background: #edf1ff; color: var(--blue); font-size: 18px; }
     .research { display: flex; align-items: center; gap: 14px; margin-top: 24px; padding-top: 22px; border-top: 1px solid var(--line); text-decoration: none; }
     .research-icon { display: grid; width: 42px; height: 42px; place-items: center; border-radius: 12px; background: #eef4ff; color: var(--blue); font-size: 18px; }
-    .activity { display: flex; align-items: center; gap: 12px; margin-top: 12px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 14px; background: #f8faff; text-decoration: none; }
+    .activities { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+    .activity { display: flex; align-items: center; gap: 12px; min-width: 0; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: #f8faff; text-decoration: none; transition: border-color .18s, transform .18s, box-shadow .18s; }
+    .activity:hover, .activity:focus-visible { transform: translateY(-2px); border-color: #9eb4ff; box-shadow: 0 8px 24px #2457f511; outline: none; }
     .activity .research-icon { width: 36px; height: 36px; flex: 0 0 36px; border-radius: 10px; }
     .activity strong, .activity small { display: block; }
     .activity strong { font-size: 13px; }
     .activity small { margin-top: 2px; color: var(--muted); font-size: 11px; }
+    .award-badge { display: inline-flex; margin-bottom: 5px; padding: 2px 7px; border: 1px solid #f1d38b; border-radius: 99px; background: #fff3ce; color: #825900; font-size: 9px; font-weight: 800; letter-spacing: .1em; line-height: 1.5; text-transform: uppercase; }
     .activity .arrow { margin-left: auto; width: 28px; height: 28px; flex-basis: 28px; background: transparent; }
     .research strong, .research small { display: block; }
     .research small { margin-top: 2px; color: var(--muted); font-size: 12px; }
@@ -69,6 +72,7 @@
     .contact a { width: fit-content; max-width: 100%; color: #d3d9e7; font-size: 11px; overflow-wrap: anywhere; text-decoration-color: #ffffff70; text-underline-offset: 3px; }
     .contact .placeholder { color: #aab5c9; font-size: 11px; }
     footer { display: flex; justify-content: space-between; gap: 14px; margin: 14px 3px 0; color: #7d8798; font-size: 11px; }
+    @media (max-width: 900px) { .activities { grid-template-columns: 1fr; } }
     @media (max-width: 760px) {
       body { display: block; padding: 18px 14px; }
       .topline { margin-bottom: 12px; }
@@ -109,16 +113,18 @@
           <span><strong data-en="Research activities" data-pt="Atividades de investigação">Research activities</strong><small data-en="Projects, publications and current work" data-pt="Projetos, publicações e trabalho em curso">Projects, publications and current work</small></span>
           <span class="arrow" aria-hidden="true">↗</span>
         </a>
-        <a class="activity" href="https://www.quatic.org/awards" target="_blank" rel="noopener noreferrer">
-          <span class="research-icon" aria-hidden="true">★</span>
-          <span><strong data-en="Most Influential QUATIC Paper Award" data-pt="Prémio de Artigo QUATIC Mais Influente">Most Influential QUATIC Paper Award</strong><small data-en="QUATIC 2016 · Awarded at QUATIC 2026" data-pt="QUATIC 2016 · atribuído no QUATIC 2026">QUATIC 2016 · Awarded at QUATIC 2026</small></span>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </a>
-        <a class="activity" href="https://2027.quatic.org/" target="_blank" rel="noopener noreferrer">
-          <span class="research-icon" aria-hidden="true">✦</span>
-          <span><strong data-en="Organizing Chair, QUATIC 2027" data-pt="Presidente da Comissão Organizadora do QUATIC 2027">Organizing Chair, QUATIC 2027</strong><small data-en="Conference organization" data-pt="Organização de conferência">Conference organization</small></span>
-          <span class="arrow" aria-hidden="true">↗</span>
-        </a>
+        <div class="activities" aria-label="Research activities">
+          <a class="activity" href="https://www.quatic.org/awards" target="_blank" rel="noopener noreferrer">
+            <span class="research-icon" aria-hidden="true">★</span>
+            <span><span class="award-badge" data-en="Award" data-pt="Prémio">Award</span><strong data-en="Most Influential QUATIC Paper Award" data-pt="Prémio de Artigo QUATIC Mais Influente">Most Influential QUATIC Paper Award</strong><small data-en="QUATIC 2016 · Awarded at QUATIC 2026" data-pt="QUATIC 2016 · atribuído no QUATIC 2026">QUATIC 2016 · Awarded at QUATIC 2026</small></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="activity" href="https://2027.quatic.org/" target="_blank" rel="noopener noreferrer">
+            <span class="research-icon" aria-hidden="true">✦</span>
+            <span><strong data-en="Organizing Chair, QUATIC 2027" data-pt="Presidente da Comissão Organizadora do QUATIC 2027">Organizing Chair, QUATIC 2027</strong><small data-en="Conference organization" data-pt="Organização de conferência">Conference organization</small></span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
       </main>
       <aside aria-label="Profile and contact">
         <img class="portrait" src="jc.png" alt="João Caldeira">
