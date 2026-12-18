@@ -20,6 +20,15 @@
     .item-label { margin: 0 0 8px; color: #2457f5; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
     .item h2 { margin: 0; font-size: 20px; line-height: 1.3; }
     .item p { margin: 8px 0 0; }
+    .profiles { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 22px; }
+    .profiles a, .paper-links a { display: inline-flex; align-items: center; gap: 5px; padding: 7px 11px; border: 1px solid #dfe6f3; border-radius: 999px; background: #f8faff; font-size: 12px; font-weight: 650; }
+    .papers-heading { margin: 0 0 6px; font-size: 24px; letter-spacing: -.025em; }
+    .paper-list { display: grid; gap: 10px; margin: 14px 0 30px; padding: 0; list-style: none; }
+    .paper { padding: 15px 16px; border: 1px solid #e4e9f2; border-radius: 13px; }
+    .paper h3 { margin: 0; font-size: 14px; line-height: 1.45; }
+    .paper-meta { margin: 4px 0 9px; color: #647087; font-size: 12px; }
+    .paper-links { display: flex; flex-wrap: wrap; gap: 7px; }
+    .paper-links a { padding: 4px 9px; font-size: 11px; }
     @media (max-width: 500px) { main { padding: 28px 22px; } }
   </style>
 </head>
@@ -30,6 +39,51 @@
     <p class="tag" data-en="Research" data-pt="Investigação">Research</p>
     <h1 data-en="Research activities" data-pt="Atividades de investigação">Research activities</h1>
     <p data-en="Research, academic service and related activities." data-pt="Investigação, serviço académico e atividades relacionadas.">Research, academic service and related activities.</p>
+    <section id="publications" aria-labelledby="papers-heading">
+      <h2 class="papers-heading" id="papers-heading" data-en="Selected research papers" data-pt="Artigos científicos selecionados">Selected research papers</h2>
+      <p data-en="For the complete publication lists, see my profiles." data-pt="Consulte os meus perfis para ver as listas completas de publicações.">For the complete publication lists, see my profiles.</p>
+      <div class="profiles">
+        <a href="https://orcid.org/0000-0003-0960-0179" target="_blank" rel="noopener noreferrer">ORCID ↗</a>
+        <a href="https://scholar.google.com/citations?user=DZhv27kAAAAJ&amp;hl=en&amp;authuser=1" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a>
+      </div>
+      <ul class="paper-list">
+        <li class="paper">
+          <h3>Software Development Process Mining: Discovery, Conformance Checking and Enhancement</h3>
+          <p class="paper-meta">QUATIC 2016 · 2017</p>
+          <div class="paper-links"><a href="https://doi.org/10.1109/QUATIC.2016.061" target="_blank" rel="noopener noreferrer" data-en="Publisher / DOI ↗" data-pt="Editora / DOI ↗">Publisher / DOI ↗</a><a href="https://research.ulusofona.pt/en/publications/software-development-process-mining-discovery-conformance-checkin/" target="_blank" rel="noopener noreferrer" data-en="Research record ↗" data-pt="Registo da publicação ↗">Research record ↗</a></div>
+        </li>
+        <li class="paper">
+          <h3>Assessing Software Development Teams' Efficiency using Process Mining</h3>
+          <p class="paper-meta">International Conference on Process Mining · 2019</p>
+          <div class="paper-links"><a href="https://doi.org/10.1109/ICPM.2019.00020" target="_blank" rel="noopener noreferrer" data-en="Publisher / DOI ↗" data-pt="Editora / DOI ↗">Publisher / DOI ↗</a><a href="https://research.ulusofona.pt/pt/publications/assessing-software-development-teams-efficiency-using-process-min/" target="_blank" rel="noopener noreferrer" data-en="Research record ↗" data-pt="Registo da publicação ↗">Research record ↗</a></div>
+        </li>
+        <li class="paper">
+          <h3>Software Development Analytics in Practice: A Systematic Literature Review</h3>
+          <p class="paper-meta">Archives of Computational Methods in Engineering · 2023</p>
+          <div class="paper-links"><a href="https://arxiv.org/pdf/2007.10213" target="_blank" rel="noopener noreferrer" data-en="Open PDF ↗" data-pt="PDF de acesso aberto ↗">Open PDF ↗</a><a href="https://doi.org/10.1007/s11831-022-09864-y" target="_blank" rel="noopener noreferrer" data-en="Publisher / DOI ↗" data-pt="Editora / DOI ↗">Publisher / DOI ↗</a></div>
+        </li>
+        <li class="paper">
+          <h3>Unveiling process insights from refactoring practices</h3>
+          <p class="paper-meta">Computer Standards &amp; Interfaces · 2022</p>
+          <div class="paper-links"><a href="https://repositorio.iscte-iul.pt/server/api/core/bitstreams/8a052bbb-7651-4f6e-bf60-2f509fade319/content" target="_blank" rel="noopener noreferrer" data-en="Open PDF ↗" data-pt="PDF de acesso aberto ↗">Open PDF ↗</a><a href="https://doi.org/10.1016/j.csi.2021.103587" target="_blank" rel="noopener noreferrer" data-en="Publisher / DOI ↗" data-pt="Editora / DOI ↗">Publisher / DOI ↗</a></div>
+        </li>
+        <li class="paper">
+          <h3>Profiling Software Developers with Process Mining and N-Gram Language Models</h3>
+          <p class="paper-meta">Preprint · 2021</p>
+          <div class="paper-links"><a href="https://arxiv.org/pdf/2101.06733" target="_blank" rel="noopener noreferrer" data-en="Open PDF ↗" data-pt="PDF de acesso aberto ↗">Open PDF ↗</a></div>
+        </li>
+        <li class="paper">
+          <h3>Influential Factors on Incident Management: Lessons Learned from a Large Sample of Products in Operation</h3>
+          <p class="paper-meta">Product-Focused Software Process Improvement · 2008</p>
+          <div class="paper-links"><a href="https://doi.org/10.1007/978-3-540-69566-0_27" target="_blank" rel="noopener noreferrer" data-en="Publisher / DOI ↗" data-pt="Editora / DOI ↗">Publisher / DOI ↗</a><a href="https://www.researchgate.net/publication/221219060_Influential_Factors_on_Incident_Management_Lessons_Learned_from_a_Large_Sample_of_Products_in_Operation" target="_blank" rel="noopener noreferrer" data-en="Full-text page ↗" data-pt="Página com texto integral ↗">Full-text page ↗</a></div>
+        </li>
+        <li class="paper">
+          <h3>A Collaborative Platform for Software Evolution Visualization: Leveraging Meta-model Driven Measurements with Big Data Strengths</h3>
+          <p class="paper-meta">MODELSWARD · 2014</p>
+          <div class="paper-links"><a href="https://www.scitepress.org/papers/2014/48807/48807.pdf" target="_blank" rel="noopener noreferrer" data-en="Open PDF ↗" data-pt="Abrir PDF ↗">Open PDF ↗</a></div>
+        </li>
+      </ul>
+    </section>
     <article class="item">
       <p class="item-label" data-en="Award" data-pt="Prémio">Award</p>
       <h2 data-en="Most Influential QUATIC Paper Award — QUATIC 2016" data-pt="Prémio de Artigo QUATIC Mais Influente — QUATIC 2016">Most Influential QUATIC Paper Award — QUATIC 2016</h2>
